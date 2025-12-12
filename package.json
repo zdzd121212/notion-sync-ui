@@ -1,9 +1,0 @@
-{
-  "dependencies": {
-    "@notionhq/client": "^2.3.0",
-    "dotenv": "^17.2.3",
-    "express": "^5.1.0",
-    "n8n": "^1.118.1",
-    "pg": "^8.16.3"
-  }
-}
